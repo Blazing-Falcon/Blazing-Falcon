@@ -1,15 +1,15 @@
 {
-  "today": "2026-12-05",
+  "today": "2026-12-06",
   "since": "2021-04-12",
-  "repos": 17,
+  "repos": 19,
   "languages": [
     [
       "Python",
-      5
+      6
     ],
     [
       "Jupyter Notebook",
-      3
+      4
     ],
     [
       "Astro",
@@ -40,8 +40,8 @@
       1
     ]
   ],
-  "contributions": 1563,
-  "streak": 0,
+  "contributions": 1690,
+  "streak": 4,
   "best": 31,
   "commits_by_year": [
     [
@@ -66,27 +66,27 @@
     ],
     [
       2026,
-      1174
+      1297
     ]
   ],
   "recent_commits": [
+    {
+      "date": "2026-12-05",
+      "repo": "medmnist-img-retrieval",
+      "sha": "c5afbdf",
+      "message": "add ai use disclosure"
+    },
+    {
+      "date": "2026-12-05",
+      "repo": "game-age-classification",
+      "sha": "b771e77",
+      "message": "add ai use disclosure"
+    },
     {
       "date": "2026-11-21",
       "repo": "weather-predict",
       "sha": "d621ff5",
       "message": "fix(retention): keep gold/hindcast for 12 months"
-    },
-    {
-      "date": "2026-11-17",
-      "repo": "farhankf.my.id",
-      "sha": "a4a1970",
-      "message": "content(site): rewrite the projects and blog abstracts"
-    },
-    {
-      "date": "2026-11-12",
-      "repo": "Dataset-Narkotika_449_486",
-      "sha": "f0b4cb2",
-      "message": "Merge pull request #2 from Kumareze/web-showcase"
     }
   ]
 }
