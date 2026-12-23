@@ -1,5 +1,5 @@
 {
-  "today": "2026-12-22",
+  "today": "2026-12-23",
   "since": "2021-04-12",
   "repos": 19,
   "languages": [
@@ -66,21 +66,21 @@
     ],
     [
       2026,
-      1311
+      1313
     ]
   ],
   "recent_commits": [
+    {
+      "date": "2026-12-22",
+      "repo": "game-age-classification",
+      "sha": "0c44ee0",
+      "message": "docs(notebook): drop the note on how the outputs were produced"
+    },
     {
       "date": "2026-12-19",
       "repo": "weather-predict",
       "sha": "d05d3cd",
       "message": "fix(bmkg): accept forecasts without a rain amount"
-    },
-    {
-      "date": "2026-12-18",
-      "repo": "game-age-classification",
-      "sha": "1d7ea34",
-      "message": "docs(dashboard): add a setup guide with the data and model downloads"
     },
     {
       "date": "2026-12-05",
